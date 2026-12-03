@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lokacija, osnovni podatki, igrišče in razporedi tekem NK Gorišnica.">
+  <title>Informacije | NK Gorišnica</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/informacije.css">
+  <script src="js/kalkulator.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#vsebina">Preskoči na vsebino</a>
+  <header class="site-header">
+    <div class="header-shell container">
+      <a href="index.html" class="navbar-logo">
+          <img src="slike/logo.jpg" alt="Logotip NK Gorišnica">
+          <span>NK Gorišnica</span>
+      </a>
+      <nav class="site-nav" aria-label="Glavna navigacija">
+        <a href="index.html">Domov</a>
+<a href="dejavnost.html">Dejavnosti</a>
+<a href="informacije.html" aria-current="page">Informacije</a>
+<a href="kontakt.html">Kontakt</a>
+      </nav>
+      <a class="header-cta" href="kontakt.html">Poveži se <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="vsebina">
+<section class="page-banner"><div class="container"><p class="eyebrow">VSE NA ENEM MESTU</p><h1>INFORMACIJE<span class="accent-dot">.</span></h1><p class="banner-lead">Lokacija, osnovni podatki in informacije za obiskovalce.</p></div></section>
+<section class="section-pad"><div class="container">
+ <div class="facts-grid"><article class="fact"><span>USTANOVLJENO</span><strong>1954</strong><p>Leto ustanovitve kluba</p></article><article class="fact"><span>DOMAČE IGRIŠČE</span><strong>Gorišnica</strong><p>Igrišče Gorišnica</p></article><article class="fact"><span>NOGOMETNA ZVEZA</span><strong>MNZ Ptuj</strong><p>Tekmovanja in razporedi</p></article></div>
+ <div class="section-head info-heading"><div><p class="eyebrow">PRAKTIČNI PODATKI</p><h2>O klubu<span class="accent-dot">.</span></h2></div><p>Pregled najpomembnejših informacij za obiskovalce.</p></div>
+ <section class="table-panel" aria-labelledby="info-title"><h3 id="info-title" class="visually-hidden">Pregled osnovnih podatkov</h3><div class="table-scroll" tabindex="0" role="region" aria-label="Tabela podatkov o klubu; na ozkih zaslonih se pomika vodoravno"><table><caption>Osnovni podatki o ŠD Gorišnica</caption><thead><tr><th scope="col">Podatek</th><th scope="col">Vrednost</th></tr></thead><tbody><tr><th scope="row">Polno ime</th><td>ŠD Gorišnica (NK Gorišnica)</td></tr><tr><th scope="row">Leto ustanovitve</th><td>1954</td></tr><tr><th scope="row">Naslov</th><td>Gorišnica 83A, 2272 Gorišnica</td></tr><tr><th scope="row">Igrišče</th><td>Igrišče Gorišnica</td></tr><tr><th scope="row">Nogometna zveza</th><td>MNZ Ptuj</td></tr></tbody></table></div></section>
+</div></section>
+<section class="section-pad info-bottom"><div class="container info-panels"><article class="info-panel"><span class="panel-label">01 / OBISK TEKME</span><h2>Na tekmo?</h2><p>Tekme se odvijajo po aktualnem tekmovalnem razporedu. Pred odhodom preveri termin, lokacijo in morebitne spremembe.</p><a class="button button-dark" href="https://www.mnzveza-ptuj.si/tekmovanja" target="_blank" rel="noopener noreferrer">Odpri razpored <span aria-hidden="true">↗</span></a></article><article class="info-panel"><span class="panel-label">02 / VPIS IN TRENINGI</span><h2>Želiš igrati?</h2><p>Za starostne skupine, možnosti vpisa, urnike treningov in morebitne stroške kontaktiraj klub. Urnikov ne navajamo, ker se spreminjajo.</p><a class="button button-outline-dark" href="kontakt.html">Kontaktni podatki <span aria-hidden="true">→</span></a></article></div></section>
+<section class="section-pad" aria-labelledby="calc-title">
+  <div class="container">
+    <div class="section-head"><div><p class="eyebrow">NAČRTUJ TRENINGE</p><h2 id="calc-title">Kalkulator časa treningov<span class="accent-dot">.</span></h2></div></div>
+    <div class="calculator">
+      <p>Izračunaj, koliko časa na teden nameniš nogometnim treningom.</p>
+      <form id="trening-form">
+        <div class="calc-fields">
+          <div><label for="stevilo-treningov">Število treningov na teden</label>
+            <input id="stevilo-treningov" name="treningi" type="number" min="0" step="1" max="100" required placeholder="npr. 3"></div>
+          <div><label for="trajanje-treninga">Trajanje treninga (minute)</label>
+            <input id="trajanje-treninga" name="minute" type="number" min="1" step="1" max="1440" required placeholder="npr. 90"></div>
+        </div>
+        <button class="button button-dark" type="submit">Izračunaj</button>
+        <p class="calc-result" id="rezultat" role="status">Rezultat bo prikazan tukaj.</p>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+  <footer class="site-footer">
+    <div class="container footer-top">
+      <div><p class="footer-brand">NK GORIŠNICA<span class="footer-dot">.</span></p><p>Lokalni nogomet. Skupna strast.</p></div>
+      <nav aria-label="Navigacija v nogi"><a href="index.html">Domov</a><a href="dejavnost.html">Dejavnosti</a><a href="informacije.html">Informacije</a><a href="kontakt.html">Kontakt</a></nav>
+    </div>
+    <div class="container footer-bottom"><small>Neuradna predstavitev kluba za šolski projekt. Stran ni uradno spletišče NK Gorišnica.</small><small>Gorišnica, Slovenija</small></div>
+  </footer>
+</body>
+</html>

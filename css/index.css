@@ -1,0 +1,193 @@
+.hero {
+  position: relative;
+  isolation: isolate;
+  min-height: 590px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background: #0b1830;
+  color: white;
+  overflow: hidden;
+}
+.hero-photo {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(6, 15, 35, 0.92) 0%,
+      rgba(6, 15, 35, 0.72) 53%,
+      rgba(6, 15, 35, 0.22) 100%
+    ),
+    url("../slike/igrisce-gorisnica.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.hero-content {
+  padding-block: 80px 110px;
+}
+.hero h1 {
+  font-size: clamp(46px, 8.6vw, 108px);
+  max-width: 1000px;
+  line-height: 0.99;
+}
+.hero h1 em {
+  font-style: normal;
+  color: #d1dbff;
+}
+.hero-content > p:not(.eyebrow) {
+  max-width: 580px;
+  color: #d3dce8;
+  margin-top: 28px;
+  font-size: 16px;
+}
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+.hero-caption {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  position: absolute;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  font-weight: 800;
+  color: #cdd6ed;
+}
+.feature-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+.feature-card {
+  background: var(--mist);
+  padding: 28px;
+  border-radius: var(--radius);
+  display: flex;
+  flex-direction: column;
+  min-height: 255px;
+}
+.feature-card:nth-child(2) {
+  background: var(--sky);
+}
+.card-number {
+  display: flex;
+  justify-content: space-between;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+  margin-bottom: 48px;
+}
+.feature-card h3 {
+  color: var(--navy);
+}
+.feature-card p {
+  color: var(--muted);
+  font-size: 14px;
+  margin: 16px 0 28px;
+}
+.feature-card .text-link {
+  margin-top: auto;
+  align-self: flex-start;
+}
+.editorial {
+  background: #fff;
+}
+.editorial-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 34px;
+  align-items: center;
+}
+.editorial-image {
+  margin: 0;
+}
+.editorial-image img {
+  border-radius: var(--radius);
+  aspect-ratio: 4/3;
+  object-fit: cover;
+}
+.editorial-image figcaption {
+  font-size: 12px;
+  color: var(--muted);
+  padding-top: 9px;
+}
+.editorial-copy h2 {
+  color: var(--navy);
+}
+.editorial-copy h2 em {
+  font-style: normal;
+  color: var(--blue);
+}
+.editorial-copy > p:not(.eyebrow) {
+  color: var(--muted);
+  max-width: 470px;
+  margin: 25px 0;
+}
+.closing-banner {
+  padding-block: 56px;
+  background: var(--navy);
+  color: #fff;
+}
+.closing-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 25px;
+}
+.closing-layout h2 {
+  font-size: clamp(30px, 4vw, 48px);
+}
+@media (min-width: 700px) {
+  .hero {
+    min-height: 660px;
+  }
+  .hero-content {
+    padding-block: 125px 140px;
+  }
+  .hero-content > p:not(.eyebrow) {
+    font-size: 18px;
+  }
+  .feature-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .feature-card {
+    padding: 25px;
+  }
+  .editorial-layout {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 55px;
+  }
+  .closing-layout {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+@media (min-width: 1100px) {
+  .hero {
+    min-height: 710px;
+  }
+  .feature-card {
+    padding: 35px;
+    min-height: 330px;
+  }
+  .card-number {
+    margin-bottom: 70px;
+  }
+  .editorial-layout {
+    gap: 95px;
+  }
+}
+
+.greeting-strip { background: var(--navy); color: white; padding: var(--s2) 0; }
+.greeting-inner { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); font-size: 18px; }
+#ura { font-variant-numeric: tabular-nums; }
