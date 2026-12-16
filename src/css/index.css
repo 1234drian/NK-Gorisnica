@@ -20,7 +20,7 @@
       rgba(6, 15, 35, 0.72) 53%,
       rgba(6, 15, 35, 0.22) 100%
     ),
-    url("../slike/igrisce-gorisnica.jpg");
+    url("/slike/igrisce-gorisnica.jpg");
   background-size: cover;
   background-position: center;
 }
